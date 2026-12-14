@@ -1,0 +1,30 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/Grid-Analysis-comprehensive-",
+  "default_branch_commit_before_reconciliation": "b716f83f95bd550ca8c7d803cb11cca986c0ec31",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "Grid Analysis 2025.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b966f70fadfa6a6a20f606d5af456aae492003ff",
+      "size": 583440,
+      "url": "https://api.github.com/repos/nousentllc/Grid-Analysis-comprehensive-/git/blobs/b966f70fadfa6a6a20f606d5af456aae492003ff",
+      "ref": "b716f83f95bd550ca8c7d803cb11cca986c0ec31",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [],
+  "compilation_gaps": [
+    {
+      "source_path": "Grid Analysis 2025.tex",
+      "status": "not_rebuilt",
+      "reason": "!pdfTeX error: pdflatex (file tcbx1200): Font tcbx1200 at 600 not found",
+      "exit_code": 12
+    }
+  ],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}
